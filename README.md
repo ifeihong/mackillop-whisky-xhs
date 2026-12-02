@@ -9,14 +9,14 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/version-v1.7.4-darkgreen?style=flat-square" alt="v1.7.4">
+  <img src="https://img.shields.io/badge/version-v1.7.5-darkgreen?style=flat-square" alt="v1.7.5">
   <img src="https://img.shields.io/badge/内容配比-6:3:1-critical?style=flat-square" alt="6:3:1 配比">
   <img src="https://img.shields.io/badge/产品露出-按层级5--40%25-critical?style=flat-square" alt="产品占比分级">
   <img src="https://img.shields.io/badge/版式原型-15种(14可用)-orange?style=flat-square" alt="15 种版式">
   <img src="https://img.shields.io/badge/产品出场-9种(7可用)-orange?style=flat-square" alt="9 种出场">
   <img src="https://img.shields.io/badge/文案骨架-12种(A--L)-orange?style=flat-square" alt="12 种骨架">
   <img src="https://img.shields.io/badge/零备注-正文%2B图上-red?style=flat-square" alt="零备注">
-  <img src="https://img.shields.io/badge/输出自查-44维-red?style=flat-square" alt="44 维自查">
+  <img src="https://img.shields.io/badge/输出自查-45维-red?style=flat-square" alt="45 维自查">
   <img src="https://img.shields.io/badge/产品事实锁-12项硬数据-purple?style=flat-square" alt="事实锁">
   <img src="https://img.shields.io/badge/酒瓶完整可见-强制规则-purple?style=flat-square" alt="完整可见">
   <img src="https://img.shields.io/badge/适配模型-GPT%20Image2%20|%20Seedream%205.0%20|%20Nano%20Banana%20Pro-green?style=flat-square" alt="多模型适配">
@@ -304,10 +304,10 @@ v1.7 不做"无产品内容"，而是把产品从主视觉降为画面元素：
 1. 输入日期/主题 → AI 按内容配比 + 已做话题台账推荐 3 个差异化方向
 2. 选方向（内容类型 / 情绪 / 视觉三维度互不相同）
 3. 先定构图指纹（M / L / B / G / 明度 / 材质 / R），再定文案骨架（A-L），回顾最近 3 篇骨架
-4. **过 44 维自查**：选题价值 + 9 维指纹 + 事实锁 + 骨架轮换 + 零备注 + 图上零备注 + 图文匹配 + 产品占比 + 道具比例 + 高奢质感 + 设计构成
+4. **过 45 维自查**：选题价值 + 9 维指纹 + 事实锁 + 骨架轮换 + 零备注 + 图上零备注 + 图文匹配 + 产品占比 + 道具比例 + 高奢质感 + 设计构成 + 高奢精致化
 5. 实际写入磁盘并交付文件链接（禁止只口头声称已生成）
 
-### 44 维自查
+### 45 维自查
 
 26 维防同质化 + 3 维事实准确 + 1 维酒瓶完整可见 + 4 维搜索与选题 + 3 维零备注与骨架 + **1 维产品占比匹配层级**。
 
@@ -347,7 +347,7 @@ mackillop-whisky-xhs/
 ├── copywriting.md           # 12 种标题公式 / 12 种文案骨架 A-L / 零备注 / CTA / Emoji / 搜索词标签池
 ├── music-guide.md           # AI 音乐指引（情绪 / BPM / 曲风 / 歌词 / 平台差异）
 ├── platform-strategy.md     # 三平台算法与 SOP + 选题四象限 + 信任经营
-├── output-spec.md           # 44 维自查 + 导演式 5 段 + 一图三包格式
+├── output-spec.md           # 45 维自查 + 导演式 5 段 + 一图三包格式
 ├── test-output/             # 每日内容包产出（按日期归档）
 └── README.md
 ```
@@ -358,6 +358,7 @@ mackillop-whisky-xhs/
 
 | 版本 | 主题 | 关键变更 |
 |---|---|---|
+| **v1.7.5** | **高奢精致化六手法** | 反馈"很普通、没设计感、体现不出高奢"——同题重做后明显更贵，差距是六个可复制动作。①主标题必须用宋体/明朝体等印刷级衬线体，**禁毛笔手写体**（手写体一出现价位立刻降到手工作坊）②标题字高 12-15%，拆两行错落，字距放大 5-10% ③至少两处真实金属反光（立体金球/烫金/厚火漆/拉丝黄铜）④15-35° 斜射光带 + 投影方向统一 ⑤至少两处元素出血被边缘裁切 ⑥纸面极淡浮雕水印；**六条至少落地四条**；自查 44→45 维 |
 | **v1.7.4** | **设计构成** | 反馈"没有设计感"——材质比例都对，但元素各占一角、均匀分布，属陈列而非设计。新增六条硬规则：主导元素占 40-60%、至少一个设计动作（出血/贯穿/叠压/极端对比/网格错位/单一强调色）、三档层级、共同对齐线、道具必须有功能、留白托举元素；自查 43→44 维 |
 | **v1.7.3** | **道具比例 + 信息闭环 + 高奢质感** | 软木塞被画成瓶高一半：新增道具比例锚（软木塞≈瓶高 1/6、杯≈瓶高 1/3）与三条禁令，禁止"前景大特写道具＋远景小瓶"；图上文字必须闭环（现象+原因+名字），引流层上限放宽到 50 字；新增高奢五不要与材质库；自查 40→43 维 |
 | **v1.7.2** | **选题价值前置** | 反馈"文案没有实际意义"——问题不在文笔，在选题是伪需求。新增选题四问（有人搜/答案意外/改变行为/可复述），**≥3 分才允许做**；列出四类不合格与四类合格选题；自查 39→40 维 |
@@ -403,5 +404,5 @@ cp -r mackillop-whisky-xhs/ your-project/.trae/skills/
 ---
 
 <p align="center">
-<small>v1.7.4 · 产品不消失，但先让内容被看见：每一张封面有自己的构图指纹，每一篇文案有自己的骨架，每一个数字忠于事实，每一个画面有一条线在做事情</small>
+<small>v1.7.5 · 产品不消失，但先让内容被看见：每一张封面有自己的构图指纹，每一篇文案有自己的骨架，每一个数字忠于事实，每一个画面都是印刷级的精致</small>
 </p>
